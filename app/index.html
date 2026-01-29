@@ -9,6 +9,8 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+
+    <script type="module" src="app.js"></script>
 </head>
 <body>
     <!-- side navigation bar -->
@@ -81,7 +83,7 @@
         <!-- dock with the name of the person you're chatting with-->
             <div class="titleDock">
                 <img src="assets/friend1.png" class="friendIcon" alt="friend icon">
-                <span style="color: white; font-size: 20px; font-weight: 500;">Mary Jane</span>
+                <span style="color: white; font-size: 20px; font-weight: 500;">John Smith</span>
                 <div class="chatOptions">
                     <img src="assets/telephone.png" class="optionIcon" alt="call voice icon">
                     <img src="assets/video-camera.png" class="cameraIcon" alt="call video icon">
@@ -91,37 +93,13 @@
 
             <!-- list of messages-->
             <div class="messagesList">
-                <div class="messageReceiver">
-                    <span class="receiverText">Hello, how are you, Sarah?</span>
-                </div>
-                <div class="messageSender">
-                    <span>Hi! I'm doing great Mary. How about you?</span>
-                </div>
-                <div class="messageReceiver">
-                    <span class="receiverText">I'm doing alright, I was wondering if you wanted to hangout tonight...</span>
-                </div>
-                <div class="messageSender">
-                    <span>Sure thing!</span>
-                </div>
-                <div class="messageReceiver">
-                    <span class="receiverText">Great! See you at 8pm on Wallace Avenue?</span>
-                </div>
-                <div class="messageSender">
-                    <span>Sure thing</span>
-                </div>
-                <div class="messageReceiver">
-                    <span class="receiverText">Alright then, see ya!</span>
-                </div>
-                <div class="messageSender">
-                    <span>Bye bye!</span>
-                </div>
             </div>
 
             <div class="messageInputContainer">
                 <img src="assets/paperclip.png" class="messagingOptionIcon" alt="attach document icon">
                 <input placeholder="Type your message here..." class="messageInputBar">
                 <img src="assets/happy.png" class="messagingOptionIcon" alt="emoji button">
-                <img src="assets/message.png" class="messagingOptionIcon" alt="send message button">
+                <img src="assets/message.png" class="messagingOptionIcon" id="sendMesssageButton" alt="send message button">
             </div>
        </div>
 </body>

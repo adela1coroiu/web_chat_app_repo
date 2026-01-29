@@ -122,6 +122,8 @@ body {
 }
 
 .thirdColumnChatPage {
+    display: flex;
+    flex-direction: column;
     flex-grow: 1;
     margin-right: 50px;
     height: 90%;
@@ -208,12 +210,13 @@ body {
 }
 
 .messageInputContainer {
-    margin-top: 50px;
+    margin-top: auto;
     display: flex;
     flex-direction: row;
     align-items: center;
     gap: 30px;
     margin-left: 20px;
+    margin-bottom: 20px;
 }
 
 .messageInputBar {

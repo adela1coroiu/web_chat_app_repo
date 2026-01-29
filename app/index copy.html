@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chat App</title>
+    <link rel="stylesheet" href="styles.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+
+    <script type="module" src="app-copy.js"></script>
+</head>
+<body>
+    <!-- side navigation bar -->
+     <div class="sideNavBar">
+        <a class="activePage">
+            <img src="assets/chat.png" class="icon" alt="chat icon">
+            <span>Chat</span>
+        </a>
+        <a>
+            <img src="assets/dashboard.png" class="icon" alt="dashboard icon">
+            <span>Dashboard</span>
+        </a>
+        <a>
+            <img src="assets/product.png" class="icon" alt="product icon">
+            <span>Product</span>
+        </a>
+        <a>
+            <img src="assets/document.png" class="icon" alt="document icon">
+            <span>Document</span>
+        </a>
+        <a>
+            <img src="assets/settings.png" class="icon" alt="settings icon">
+            <span>Settings</span>
+        </a>
+        <a class="loginAnchor">
+            <img src="assets/logout.png" class="icon" alt="logout icon">
+            <span>Logout</span>
+        </a>
+     </div>
+
+     <!-- friends scrollable view -->
+      <div class="secondColumnChatPage">
+        <h1 class="mainTitleText">Chat</h1>
+        
+        <h2 class="secondaryTitleText">Inbox</h2>
+        
+        <div class="searchBar">
+            <input class="searchInput" placeholder="Search...">
+            <img src="assets/search.png" class="searchIcon" alt="search icon">
+        </div>
+        
+        <div class="friendsList">
+            <div class="scrollArea">
+                <div class="friendCard">
+                    <img src="assets/friend1.png" class="friendIcon" alt="friend picture">
+                    <span>Mary Jane</span>
+                </div>
+                <div class="friendCard">
+                    <img src="assets/friend2.png" class="friendIcon" alt="friend picture">
+                    <span>John Smith</span>
+                </div>
+                <div class="friendCard">
+                    <img src="assets/friend3.png" class="friendIcon" alt="friend picture">
+                    <span>Denise Crawford</span>
+                </div>
+                <div class="friendCard">
+                    <img src="assets/friend4.png" class="friendIcon" alt="friend picture">
+                    <span>Stella Jhones</span>
+                </div>
+                <div class="friendCard">
+                    <img src="assets/friend5.png" class="friendIcon" alt="friend picture">
+                    <span>Jenny Drew</span>
+                </div>
+            </div>
+        </div>
+      </div>
+
+      <!-- chat window for friends page -->
+       <div class="thirdColumnChatPage">
+        <!-- dock with the name of the person you're chatting with-->
+            <div class="titleDock">
+                <img src="assets/friend1.png" class="friendIcon" alt="friend icon">
+                <span style="color: white; font-size: 20px; font-weight: 500;">Mary Jane</span>
+                <div class="chatOptions">
+                    <img src="assets/telephone.png" class="optionIcon" alt="call voice icon">
+                    <img src="assets/video-camera.png" class="cameraIcon" alt="call video icon">
+                    <img src="assets/more.png" class="optionIcon" alt="more icon">
+                </div>  
+            </div>
+
+            <!-- list of messages-->
+            <div class="messagesList">
+            </div>
+
+            <div class="messageInputContainer">
+                <img src="assets/paperclip.png" class="messagingOptionIcon" alt="attach document icon">
+                <input placeholder="Type your message here..." class="messageInputBar">
+                <img src="assets/happy.png" class="messagingOptionIcon" alt="emoji button">
+                <img src="assets/message.png" class="messagingOptionIcon" id="sendMesssageButton" alt="send message button">
+            </div>
+       </div>
+</body>
+</html>
