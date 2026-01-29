@@ -1,0 +1,233 @@
+body {
+    background-image: url('assets/background.png');
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+    margin: 0;
+    font-family: 'Open Sans', sans-serif;
+    display: flex;
+    height: 100vh;
+    gap: 40px;
+}
+
+.sideNavBar {
+    width: 250px;
+    height: 100%;
+    overflow: auto;
+    background-color: white;
+    flex-shrink: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+.sideNavBar a {
+    color: black;
+    padding: 20px;
+    font-size: 18px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.sideNavBar a.activePage {
+    display: flex;
+    background-color: rgb(197, 232, 252);
+}
+
+.loginAnchor {
+    margin-top: auto;
+}
+
+.icon {
+    width: 20px;
+    height: 20px;
+}
+
+.secondColumnChatPage {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    
+}
+
+.mainTitleText {
+    font-weight: 600;
+    font-size: 30px;
+    color: white;
+}
+
+.secondaryTitleText {
+    font-weight: 400;
+    font-size: 20px;
+    color: white
+}
+
+.searchBar {
+    display: flex;
+    flex-direction: row;
+    gap: 15px;
+    justify-content: center;
+    margin-bottom: 10px;
+}
+
+.searchInput {
+    width: 80%;
+    background-color: white;
+    border: 1px solid #c5c5c5;
+    border-radius: 30px;
+    text-align: center;
+}
+
+.searchIcon {
+    width: 50px;
+    height: 50px;
+}
+
+.friendsList {
+    width: 450px;
+    height: 70%;
+    border: 1px solid #c5c5c5;
+    border-radius: 10px;
+    background-color: rgb(255, 255, 255);
+    display: flex;
+    flex-direction: column;
+    flex-shrink: 0;
+    align-self: center;
+    margin-top: 10px;
+}
+
+.scrollArea {
+    flex-grow: 1;
+    overflow-y: auto;
+}
+
+.friendCard {
+    background-color: #f4f3f300;
+    border-bottom: 1px solid rgb(227, 227, 227);
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+    padding-top: 30px;
+    padding-bottom: 30px;
+}
+
+.friendIcon {
+    width: 55px;
+    height: 55px;
+    margin-left: 50px;
+    margin-right: 50px;
+    border-radius: 50%;
+    box-shadow: 0 6px 12px #bab2b2db;
+}
+
+.thirdColumnChatPage {
+    flex-grow: 1;
+    margin-right: 50px;
+    height: 90%;
+    background-color: rgba(255, 255, 255, 0.496);
+    border: 1px solid #c5c5c5;
+    border-radius: 20px;
+    align-self: center;
+}
+
+.titleDock {
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    background-color: #605ad5ee;
+    border-radius: 20px;
+    padding: 30px;
+    box-shadow: 0px 8px 15px rgba(0, 0, 0, 0.5);
+}
+
+.chatOptions {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    margin-left: auto;
+    gap: 20px;
+}
+
+.optionIcon {
+    width: 30px;
+    height: 30px;
+}
+
+.optionIcon:hover {
+    width: 33px;
+    height: 33px;
+}
+
+.cameraIcon {
+    width: 35px;
+    height: 35px;
+    margin-top: 10px;
+}
+
+.cameraIcon:hover {
+    width: 38px;
+    height: 38px;
+    margin-top: 10px;
+}
+
+
+.messagesList {
+    margin-top: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    overflow-y: auto;
+}
+
+.messageReceiver {
+    background-color: #3f76ed;
+    width: 200px;
+    height: auto;
+    margin-right: auto;
+    margin-left: 20px;
+    padding: 10px;
+    border: 1px solid #3561c2;
+    border-radius: 20px;
+}
+
+.receiverText {
+    color: white;
+}
+
+.messageSender {
+    background-color: #e6e4e4;
+    width: 200px;
+    height: auto;
+    margin-left: auto;
+    margin-right: 20px;
+    padding: 10px;
+    border: 1px solid #a6a6a6;
+    border-radius: 20px;
+}
+
+.messageInputContainer {
+    margin-top: 50px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 30px;
+    margin-left: 20px;
+}
+
+.messageInputBar {
+    width: 70%;
+    padding: 15px;
+    border-radius: 25px;
+}
+
+.messagingOptionIcon {
+    width: 35px;
+    height: 35px;
+}
+
+.messagingOptionIcon:hover {
+    width: 38px;
+    height: 38px;
+}
