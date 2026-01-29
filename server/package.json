@@ -1,0 +1,17 @@
+{
+  "name": "ws-1",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node ."
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "redis": "^5.10.0",
+    "ws": "^8.19.0"
+  }
+}
