@@ -13,6 +13,25 @@
     <script type="module" src="app.js"></script>
 </head>
 <body>
+    <div id="loginModal" class="modalOverlay">
+        <div class="modalContent">
+            <h2 style="font-weight: 400;">Welcome to chat!</h2>
+
+            <p>Choose your avatar! :D</p>
+            <div class="avatarPicker">
+                <img src="assets/friend1.png" data-img="friend1.png" class="avatarIcon selected" alt="icon">
+                <img src="assets/friend2.png" data-img="friend2.png" class="avatarIcon" alt="icon">
+                <img src="assets/friend3.png" data-img="friend3.png" class="avatarIcon" alt="icon">
+                <img src="assets/friend4.png" data-img="friend4.png" class="avatarIcon" alt="icon">
+                <img src="assets/friend5.png" data-img="friend5.png" class="avatarIcon" alt="icon">
+            </div>
+
+            <input type="text" id="usernameInput" placeholder="Enter your name...">
+            <button id="joinButton">Join</button>
+        </div>
+    </div>
+
+
     <!-- side navigation bar -->
      <div class="sideNavBar">
         <a class="activePage">
@@ -54,26 +73,7 @@
         
         <div class="friendsList">
             <div class="scrollArea">
-                <div class="friendCard">
-                    <img src="assets/friend1.png" class="friendIcon" alt="friend picture">
-                    <span>Mary Jane</span>
-                </div>
-                <div class="friendCard">
-                    <img src="assets/friend2.png" class="friendIcon" alt="friend picture">
-                    <span>John Smith</span>
-                </div>
-                <div class="friendCard">
-                    <img src="assets/friend3.png" class="friendIcon" alt="friend picture">
-                    <span>Denise Crawford</span>
-                </div>
-                <div class="friendCard">
-                    <img src="assets/friend4.png" class="friendIcon" alt="friend picture">
-                    <span>Stella Jhones</span>
-                </div>
-                <div class="friendCard">
-                    <img src="assets/friend5.png" class="friendIcon" alt="friend picture">
-                    <span>Jenny Drew</span>
-                </div>
+                
             </div>
         </div>
       </div>
@@ -82,7 +82,7 @@
        <div class="thirdColumnChatPage">
         <!-- dock with the name of the person you're chatting with-->
             <div class="titleDock">
-                <img src="assets/friend1.png" class="friendIcon" alt="friend icon">
+                <img src="assets/friend2.png" class="friendIcon" alt="friend icon">
                 <span style="color: white; font-size: 20px; font-weight: 500;">John Smith</span>
                 <div class="chatOptions">
                     <img src="assets/telephone.png" class="optionIcon" alt="call voice icon">
