@@ -5,8 +5,9 @@ class ChatController {
     constructor(myUser, targetUser) {
         this.me = null;
         this.them = null;
-        this.setupLogin();
         this.myAvatar = "friend1.png";
+        this.globalHistory = [];
+        this.setupLogin();
     }
 
     setupLogin() {
@@ -51,21 +52,20 @@ class ChatController {
         this.connection.subscribe('data', (payload) => {
             console.log("Packet received:", payload);
 
+            if(payload.type === 'history') {
+                this.globalHistory = payload.messages;
+                if(this.them) {
+                    this.renderSelectedHistory();
+                }
+            }
             if (payload.type === 'user_list') {
                 console.log("Updating list with:", payload.users);
                 this.updateFriendsList(payload.users);
             } 
-            else if (payload.type === 'history') {
-                const list = document.querySelector('.messagesList');
-                list.innerHTML = '';
-                payload.messages.forEach(m => {
-                    const type = m.from === this.me ? 'messageSender' : 'messageReceiver';
-                    this.renderMessage(m.text, type);
-                });
-            } 
             else if (payload.type === 'data' || payload.from) {
+                this.globalHistory.push(payload);
                 if (payload.from === this.them) {
-                    this.renderMessage(payload.text, 'messageReceiver');
+                    this.renderMessage(payload.text, 'messageReceiver', payload.timestamp);
                 }
             }
         });
@@ -103,7 +103,9 @@ class ChatController {
                 if(titleImg) {
                     titleImg.src = `assets/${user.avatar}`;
                 }
-                document.querySelector('.messagesList').innerHTML = '';
+
+                this.renderSelectedHistory();
+                //document.querySelector('.messagesList').innerHTML = '';
             };
 
             scrollArea.appendChild(div);
@@ -120,6 +122,13 @@ class ChatController {
                 return;
 
             this.renderMessage(val, 'messageSender');
+            this.globalHistory.push({
+                from: this.me,
+                targetId: this.them,
+                text: val,
+                timestamp: Date.now()
+            })
+
             this.connection.send({
                 type: 'private_msg',
                 userId: this.me,
@@ -144,6 +153,19 @@ class ChatController {
         div.innerHTML = `<span>${text}</span>`;
         list.appendChild(div);
         list.scrollTop = list.scrollHeight;
+    }
+
+    renderSelectedHistory() {
+        const list = document.querySelector('.messagesList');
+        list.innerHTML = '';
+        const filtered = this.globalHistory.filter(message => {
+            return (message.from === this.me && message.targetId === this.them) || (message.from === this.them && message.targetId === this.me);
+        });
+
+        filtered.forEach(message => {
+            const type = message.from === this.me ? 'messageSender' : 'messageReceiver';
+            this.renderMessage(message.text, type);
+        })
     }
 }
 

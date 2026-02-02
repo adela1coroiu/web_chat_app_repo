@@ -59,14 +59,14 @@ class MessageRouter {
             socket.userId = userId;
             await this.tracker.createSession(userId, data.avatar, socket);
 
-            const history = await this.redis.lRange('global_chat_history', 0, -1);
+            const history = await this.redis.lRange('global_chat_history', 0, -1); 
             socket.send(JSON.stringify({
                 type: 'history',
                 messages: history.map(message => JSON.parse(message))
             }))
         }
         else if(type === 'private_msg') {
-            const messagePayload = { from: userId, text: message, timestamp: Date.now() };
+            const messagePayload = { from: userId, targetId: targetId, text: message, timestamp: Date.now() };
 
             await this.redis.rPush('global_chat_history', JSON.stringify(messagePayload));
 
